@@ -269,7 +269,6 @@
         )
     )
 )
-
 ;; AI Oracle resolves dispute
 (define-public (resolve-dispute (escrow-id uint) (buyer-percentage uint))
     (let
