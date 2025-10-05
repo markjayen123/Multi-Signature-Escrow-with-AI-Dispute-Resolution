@@ -165,7 +165,6 @@
         (ok escrow-id)
     )
 )
-
 ;; Sign escrow completion
 (define-public (sign-completion (escrow-id uint))
     (let
