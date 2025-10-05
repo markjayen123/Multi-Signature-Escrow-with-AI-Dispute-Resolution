@@ -210,7 +210,6 @@
         )
     )
 )
-
 ;; Release funds to seller
 (define-private (release-funds (escrow-id uint))
     (let
