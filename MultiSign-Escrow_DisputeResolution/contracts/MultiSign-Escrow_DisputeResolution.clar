@@ -321,7 +321,6 @@
         )
     )
 )
-
 ;; Cancel expired escrow (refund to buyer)
 (define-public (cancel-expired-escrow (escrow-id uint))
     (let
