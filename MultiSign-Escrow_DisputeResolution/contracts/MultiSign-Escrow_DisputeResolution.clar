@@ -234,7 +234,6 @@
         (ok true)
     )
 )
-
 ;; Initiate dispute
 (define-public (initiate-dispute (escrow-id uint) (reason (string-ascii 512)))
     (let
